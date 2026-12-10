@@ -62,7 +62,7 @@ small { color: #5b6a6c; font-size: 0.8em; display: block; }
   padding: 0 clamp(1.5rem, 5vw, 4.5rem) clamp(2.5rem, 7vh, 5rem);
 }
 .hero h1 {
-  font-size: clamp(3.2rem, 12.5vw, 11.5rem);
+  font-size: clamp(2.4rem, 9.2vw, 10.5rem);
   font-weight: 800;
   line-height: 0.85;
   margin-left: -0.04em;
